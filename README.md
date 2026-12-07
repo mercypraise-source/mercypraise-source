@@ -8,5 +8,5 @@ BSc in Chemistry (University of Nairobi, 2025) focused on **medicinal chemistry*
 
 ### Current Focus
 - Advancing research and reproducible workflows in neuropharmacology and pharmaceutical chemistry for drug discovery
-- Exploring environmental pharmaceutical pollutants, molecular recalcitrance, and sustainable chemistry
+- Exploring environmental pharmaceutical pollutants, molecular recalcitrance, sustainable chemistry, One Health and AMR 
 - Advancing global youth advocacy, women in STEM initiatives, equitable reproductive health literacy and gender responsive biomedical research
