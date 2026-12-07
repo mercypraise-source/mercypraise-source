@@ -4,7 +4,7 @@ BSc in Chemistry (University of Nairobi, 2025) focused on **medicinal chemistry*
 
 - **ORCID:** `0009-0008-6885-2046`
 - **Affiliations & Leadership:** OWSD Affiliate Member · SETAC Member · Kenya Chemical Society (KCS) Member · Green Chemistry for Sustainability Member · Theirworld Global Youth Ambassador (2-year term) · Aspire Institute Alumna (Cohort 4)
-- **Tools & Focus:** Analytical chemistry & spectroscopy (IR, UV-Vis, NMR), SDS and harzadous waste management, nanochemistry, organic chemistry, computational chemistry, molecular modeling,sustainable/green chemistry workflows and scientific training via Labroots, Thermofisher Scientific and Proteintech Workshops
+- **Tools & Focus:** Analytical chemistry & spectroscopy (IR, UV-Vis, NMR), SDS and hazardous waste management, nanochemistry, organic chemistry, computational chemistry, molecular modeling, sustainable/green chemistry workflows and scientific training via Labroots, Thermofisher Scientific and Proteintech Workshops
 
 ### Current Focus
 - Advancing research and reproducible workflows in neuropharmacology and pharmaceutical chemistry for drug discovery
