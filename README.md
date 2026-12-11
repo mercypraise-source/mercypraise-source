@@ -1,4 +1,4 @@
-# Hi, I'm Mercy Praise Wafula
+# Hi, I'm Mercy Praise 
 
 BSc in Chemistry (University of Nairobi, 2025) focused on **medicinal chemistry**, **drug discovery**, and **environmental chemistry**, alongside global leadership and clinical operations experience.
 
