@@ -7,6 +7,6 @@ BSc in Chemistry (University of Nairobi, 2025) focused on **medicinal chemistry*
 - **Tools & Focus:** Analytical chemistry & spectroscopy (IR, UV-Vis, NMR), SDS and hazardous waste management, nanochemistry, organic chemistry, computational chemistry, cheminformatics, molecular modeling, Python/Pandas/Numpy/RDKit/scikit-learn workflows, sustainable/green chemistry workflows and scientific training via Labroots, Thermofisher Scientific and Proteintech Workshops.
 - **Writing:** Blogging, Scientific Writing, Creative (Personal) Writing, Novels.
 ### Current Focus
-- Advancing research and reproducible workflows in neuropharmacology and pharmaceutical chemistry for drug discovery, including building cheminformatics and QSAR/molecular modeling workflows with Python, RDKit and scikit-learn.
+- Advancing research and reproducible workflows in neuropharmacology and pharmaceutical chemistry for drug discovery, including building foundational cheminformatics and QSAR/molecular modeling workflows with Python, RDKit and scikit-learn.
 - Exploring environmental pharmaceutical pollutants, molecular recalcitrance, sustainable chemistry, One Health and AMR.
 - Advancing global youth advocacy, women in STEM initiatives, equitable reproductive health literacy and gender responsive biomedical research.
